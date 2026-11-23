@@ -32,7 +32,8 @@ title: STAT 201A - Theory of Probability & Statistics
 - **Midterm Review:** [Midterm Review]({{ site.baseurl }}/Notes/midterm_review.html)
 
 - **Week 7:** [Common Families of Distributions]({{ site.baseurl }}/Notes/6.Week6.html)
-- **Week 8:** [Normal, Beta, and Cauchy; Exponential and Location–Scale Families; Inequalities and Identities]({{ site.baseurl }}/Notes/8.Week8.html)
+- **Week 8:** [Normal, Beta, and Cauchy; Exponential and Location–Scale Families]({{ site.baseurl }}/Notes/8.Week8.html)
+- **Week 9:** [Inequalities and Identities; Joint and Marginal Distributions]({{ site.baseurl }}/Notes/9.Week9.html)
 
 
 <!-- - **Week 7:** [Common Families of Distributions]({{ site.baseurl }}/Notes/6.Week6.html) -->
