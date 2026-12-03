@@ -36,6 +36,8 @@ title: STAT 201A - Theory of Probability & Statistics
 - **Week 9:** [Inequalities and Identities]({{ site.baseurl }}/Notes/9.Week9.html)
 - **Week 10:** [Joint, Marginal, and Conditional Distributions; Independence]({{ site.baseurl }}/Notes/10.Week10.html)
 
+- **Final Review:** [Final Review]({{ site.baseurl }}/Notes/final_review.html)
+
 
 <!-- - **Week 7:** [Common Families of Distributions]({{ site.baseurl }}/Notes/6.Week6.html) -->
 
