@@ -23,7 +23,7 @@ Homework will be assigned approximately every two weeks and submitted through Ca
 
 ---
 
-- **Homework 5:** [web]({{ site.baseurl }}/HWs/hw5.html), [pdf]({{ site.baseurl }}/HWs/hw5.pdf); solutions:
+- **Homework 5:** [web]({{ site.baseurl }}/HWs/hw5.html), [pdf]({{ site.baseurl }}/HWs/hw5.pdf); solutions: [web]({{ site.baseurl }}/HWs/hw5_sol.html), [pdf]({{ site.baseurl }}/HWs/hw5_sol.pdf)
 
 ---
 
