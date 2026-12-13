@@ -27,3 +27,7 @@ Homework will be assigned approximately every two weeks and submitted through Ca
 
 ---
 
+- **Final Exam:** solutions: [web]({{ site.baseurl }}/Exams/finalexam_sol.html), [pdf]({{ site.baseurl }}/Exams/finalexam_sol.pdf)
+
+---
+
